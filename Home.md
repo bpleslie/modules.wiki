@@ -7,7 +7,7 @@ Brad_Base
 Brad_Dropship
 
 * Simple dropship module with a custom model for suppliers / vendors, a product attribute to set a supplier and order observer to send order details to appropriate supplier(s)
-* TODO: add source model for product attribute, build out observer logic for new order that sends info to the supplier email
+* TODO: fix source model for product attribute, build out observer logic for new order that sends info to the supplier email
 * Goals: continue building out the supplier integrations to include API, make that process as dynamic as possible
 
 Brad_Restrictions
